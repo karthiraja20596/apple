@@ -1,0 +1,10 @@
+const s="monday"
+const t=s.split('').reverse().join('')
+console.log(t);
+
+let r;
+ for (let i=s.length;i>=0;i--){
+     r=r+s[i]
+ }
+ console.log(r);
+
